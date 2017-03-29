@@ -1,0 +1,10 @@
+Retail shops and markets sell their products to the customer through multiple medium of distribution. Retail market and shops are where customers can get all the essential things to lead the life in one place. Retail supporting services like billing plays a vital role in retail markets to gain customers towards by providing accuracy because trust attracts the customers but manual billing process is the typical and lengthy time consuming one, billing person might produce the conflict bill because of confusing and tiring. Automated makes this tedious into a simpler one, it can be attained through billing software. 
+ Provides Feasible Solution Through Pos
+The most authentic billing and inventory software have been providing by[Billing Software In Coimbatore](http://ecbill.com/). It makes the billing process light and less time consuming whether it for the small grocery shop or for the retail markets. It uses POS – Point Of Sale / Point Of Services a digital cash register that outcomes consistent transactions or process. It has all the information related to the each and every product of the shop in the database like price, product number and brand name etc.
+ POS have a control over the variety of Input or Output devices like a bar code reader, a computer, printer, magnetic card reader and more commonly a touch screen display for digital devices. It helps us to fetch the data about a product at any minute now at the same time precisely from the cloud database.  Aside from that retail billing software in Chennai provides all the information related to sales data, inventory and accountancy.
+Retail billing software in Chennai one of the leading billing software provides among the competitors because of the reliability of their product and available at affordable prices to the customers of various field. It provides the enhanced security services and alerts us through the SMS if there is any malpractice and also provides us the auto-back feature. It handles all the information related to accounting aspects at easy by integrated with the financial accounting module.
+Visit: http://ecbill.com/
+
+
+
+
